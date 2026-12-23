@@ -27,7 +27,7 @@ Aktuelle Version: **0.2.0-alpha.4**, 2026-12-23 — eine Testversion; eine stabi
 - **Verbinden, was du hast**: API-Schlüssel (Anthropic, OpenAI, Google Gemini und jeder OpenAI-kompatible Dienst), ChatGPT / Codex, Grok Build und Google Antigravity über ihre offiziellen Programme.
 - **Modelle auf dem eigenen Rechner ausführen** mit llama.cpp, Ollama oder LM Studio.
 - **Agenten am Projekt arbeiten lassen**, mit deinen Berechtigungen, und das Ergebnis in der Live-Vorschau sehen.
-- **Die Kontrolle behalten**: Schlüssel liegen im Passwortspeicher des Systems, der Modus Local Only ruft nie die Cloud.
+- **Die Kontrolle behalten**: Schlüssel liegen im Passwortspeicher des Systems, der Modus Local Only greift nie auf die Cloud zu.
 
 Ein Claude-Pro- oder Max-Tarif wird nur mit seinen Limits angezeigt: Anthropic erlaubt anderen Programmen nicht, darüber zu chatten. Cloud-Dienste können Kosten verursachen. Viele Cloud-Verbindungen sind mit automatischen Tests geprüft, noch nicht mit echten Konten. Die Oberfläche gibt es auf Englisch, Russisch und Deutsch.
 
@@ -40,7 +40,7 @@ Ein Claude-Pro- oder Max-Tarif wird nur mit seinen Limits angezeigt: Anthropic e
 | **Installer (.exe)** — für die meisten empfohlen; aktualisiert sich selbst | Datei ausführen | [setup.exe](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64-setup.exe) |
 | MSI — für verwaltete Rechner; Updates verlangen Administratorrechte | Datei ausführen | [.msi](#weitere-installationsarten) |
 
-Der Installer ist nicht code-signiert, daher kann Windows SmartScreen warnen. Prüfe zuerst die Datei: `Get-FileHash <Datei>` muss zur Zeile in [SHA256SUMS.txt](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/SHA256SUMS.txt) passen. Dann **Weitere Informationen → Trotzdem ausführen**.
+Der Installer ist nicht code-signiert, daher kann Windows SmartScreen warnen. Prüfe zuerst die Datei: die Ausgabe von `Get-FileHash <Datei>` muss zur Zeile in [SHA256SUMS.txt](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/SHA256SUMS.txt) passen. Dann **Weitere Informationen → Trotzdem ausführen**.
 
 ### Linux (x86_64, glibc 2.39 oder neuer)
 
@@ -54,7 +54,7 @@ Ubuntu 22.04 und Debian 12 sind zu alt (`ldd --version` zeigt die glibc-Version)
 
 ## Weitere Installationsarten
 
-- [Windows MSI](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64.msi). Nimm **entweder** den .exe-Installer **oder** das MSI: beide installieren nebeneinander, und du hast zwei Kopien.
+- [Windows MSI](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64.msi). Nimm **entweder** den .exe-Installer **oder** das MSI: Beide werden nebeneinander installiert, und du hast dann zwei Kopien.
 - [Alle Dateien dieser Version](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.4) · [Prüfsummen](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/SHA256SUMS.txt). Die Dateien `.sig` und `latest.json` braucht das automatische Update; du brauchst sie nicht.
 
 
@@ -63,15 +63,15 @@ Ubuntu 22.04 und Debian 12 sind zu alt (`ldd --version` zeigt die glibc-Version)
 Das Programm aktualisiert sich selbst: .exe-Installer und AppImage direkt, DEB und RPM nach Eingabe deines Passworts, MSI nach Freigabe mit Administratorrechten. Wenn ein Update nicht gelingt, lade das neue Paket und installiere es über das alte.
 
 > [!WARNING]
-> Dies ist eine Testversion. Sichere wichtige Projekte und Daten. Für spätere Testversionen wähle **Einstellungen → Updates → Alpha**: der voreingestellte Kanal Stable bietet sie nicht an.
+> Dies ist eine Testversion. Sichere wichtige Projekte und Daten. Für spätere Testversionen wähle **Einstellungen → Updates → Alpha**: Der voreingestellte Kanal Stable bietet sie nicht an.
 
 ## Frühere Versionen
 
 [0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [alle Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
 > [!CAUTION]
-> Installiere 0.1.x nicht: diese Version löscht Chats und Projekte, ohne auf deine Bestätigung zu warten. Der Update-Kanal Stable bietet weiterhin 0.1.1 an.
+> Installiere 0.1.x nicht: Diese Version löscht Chats und Projekte, ohne auf deine Bestätigung zu warten. Der Update-Kanal Stable bietet weiterhin 0.1.1 an.
 
 ## Probleme und Fragen
 
-[Erstelle ein Issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose) mit System, Version der App und installiertem Paket. Niemals API-Schlüssel oder private Daten einfügen.
+[Erstelle ein Issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose) mit System, Version der App und installiertem Paket. Füge niemals API-Schlüssel oder private Daten ein.
