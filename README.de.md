@@ -67,7 +67,7 @@ Das Programm aktualisiert sich selbst: .exe-Installer und AppImage direkt, DEB u
 
 ## Frühere Versionen
 
-[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [alle Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [alle Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
 > [!CAUTION]
 > Installiere 0.1.x nicht: Diese Version löscht Chats und Projekte, ohne auf deine Bestätigung zu warten. Der Update-Kanal Stable bietet weiterhin 0.1.1 an.

@@ -67,7 +67,7 @@ Ubuntu 22.04 и Debian 12 слишком старые (`ldd --version` пока�
 
 ## Предыдущие версии
 
-[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [все выпуски](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [все выпуски](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
 > [!CAUTION]
 > Не устанавливайте 0.1.x: эта версия удаляет чаты и проекты, не дожидаясь вашего подтверждения. Канал обновлений Stable всё ещё предлагает 0.1.1.
