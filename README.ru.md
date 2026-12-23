@@ -9,21 +9,21 @@
 
 [English](README.md) · **Русский** · [Deutsch](README.de.md)
 
-Актуальная версия: **0.2.0-alpha.3**, 2026-12-23 — тестовая; стабильного выпуска пока нет.
+Актуальная версия: **0.2.0-alpha.4**, 2026-12-23 — тестовая; стабильного выпуска пока нет.
 
-<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64-setup.exe"><img src="assets/button-windows-ru.svg" alt="Скачать для Windows" width="300"></a>
-<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.AppImage"><img src="assets/button-linux-ru.svg" alt="Скачать для Linux" width="300"></a>
+<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64-setup.exe"><img src="assets/button-windows-ru.svg" alt="Скачать для Windows" width="300"></a>
+<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-linux-x86_64.AppImage"><img src="assets/button-linux-ru.svg" alt="Скачать для Linux" width="300"></a>
 
 [Другие варианты установки](#другие-варианты-установки) · [Сообщить о проблеме](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose)
 
 <img src="assets/screenshots/agent-preview.png" alt="Агент делает веб-страницу, а живой предпросмотр рядом с чатом показывает её" width="100%">
-<sub>На снимке следующая версия, 0.2.0-alpha.4.</sub>
 
 </div>
 
 ## Что умеет программа
 
 - **Чат** с облачными и локальными моделями в одном окне: файлы, PDF и изображения, ветки, экспорт в Markdown.
+- **Phantom Free**: начать на бесплатных моделях OpenRouter с вашим аккаунтом OpenRouter: вход в браузере, ключ вводить не нужно.
 - **Подключить то, что уже есть**: API-ключи (Anthropic, OpenAI, Google Gemini и любые сервисы, совместимые с OpenAI), ChatGPT / Codex, Grok Build и Google Antigravity через их официальные программы.
 - **Запускать модели на своём компьютере** через llama.cpp, Ollama или LM Studio.
 - **Поручать агентам работу над проектом** в рамках ваших разрешений и смотреть результат в живом предпросмотре.
@@ -37,37 +37,37 @@
 
 | Пакет | Как установить | Скачать |
 |---|---|---|
-| **Установщик (.exe)** — подходит большинству; обновляется сам | Запустить файл | [setup.exe](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64-setup.exe) |
-| MSI — для управляемых компьютеров; сам не обновляется | Запустить файл | [.msi](#другие-варианты-установки) |
+| **Установщик (.exe)** — подходит большинству; обновляется сам | Запустить файл | [setup.exe](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64-setup.exe) |
+| MSI — для управляемых компьютеров; для обновления нужны права администратора | Запустить файл | [.msi](#другие-варианты-установки) |
 
-У установщика нет цифровой подписи кода, поэтому Windows SmartScreen может показать предупреждение. Сначала проверьте файл: `Get-FileHash <файл>` должен совпасть со строкой в [SHA256SUMS.txt](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/SHA256SUMS.txt). Затем нажмите **Подробнее → Выполнить в любом случае**.
+У установщика нет цифровой подписи кода, поэтому Windows SmartScreen может показать предупреждение. Сначала проверьте файл: `Get-FileHash <файл>` должен совпасть со строкой в [SHA256SUMS.txt](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/SHA256SUMS.txt). Затем нажмите **Подробнее → Выполнить в любом случае**.
 
 ### Linux (x86_64, glibc 2.39 или новее)
 
 | Пакет | Как установить | Скачать |
 |---|---|---|
-| **AppImage** — переносимый, ничего устанавливать не надо; обновляется сам | `chmod +x`, затем запустить | [AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.AppImage) |
-| DEB — Ubuntu 24.04+, Linux Mint 22+, Debian 13+ | `sudo apt install ./<файл>.deb` | [.deb](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.deb) |
-| RPM — Fedora и совместимые | `sudo dnf install ./<файл>.rpm` | [.rpm](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio-0.2.0-alpha.3-1.x86_64.rpm) |
+| **AppImage** — переносимый, ничего устанавливать не надо; обновляется сам | `chmod +x`, затем запустить | [AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-linux-x86_64.AppImage) |
+| DEB — Ubuntu 24.04+, Linux Mint 22+, Debian 13+; при обновлении спросит пароль | `sudo apt install ./<файл>.deb` | [.deb](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-linux-amd64.deb) |
+| RPM — Fedora и совместимые; при обновлении спросит пароль | `sudo dnf install ./<файл>.rpm` | [.rpm](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-linux-x86_64.rpm) |
 
 Ubuntu 22.04 и Debian 12 слишком старые (`ldd --version` покажет версию glibc). Если AppImage сообщает, что нет FUSE, добавьте `--appimage-extract-and-run`.
 
 ## Другие варианты установки
 
-- [Windows MSI](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64_en-US.msi). Используйте **или** установщик .exe, **или** MSI: они ставятся рядом, и получаются две копии программы.
-- [Все файлы этой версии](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [контрольные суммы](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/SHA256SUMS.txt). Файлы `.sig` и `latest.json` нужны автоматическому обновлению, скачивать их не нужно.
+- [Windows MSI](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64.msi). Используйте **или** установщик .exe, **или** MSI: они ставятся рядом, и получаются две копии программы.
+- [Все файлы этой версии](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.4) · [контрольные суммы](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/SHA256SUMS.txt). Файлы `.sig` и `latest.json` нужны автоматическому обновлению, скачивать их не нужно.
 
 
 ## Обновление
 
-Установщик .exe и AppImage обновляются внутри программы. Для MSI, DEB и RPM скачайте новый пакет и установите поверх старого.
+Программа обновляется сама: установщик .exe и AppImage сразу, DEB и RPM после запроса пароля, MSI после запроса прав администратора. Если обновление не прошло, скачайте новый пакет и установите поверх старого.
 
 > [!WARNING]
 > Это тестовая версия. Сделайте резервную копию важных проектов и данных. Чтобы получать следующие тестовые версии, выберите **Настройки → Обновления → Alpha**: канал Stable, выбранный по умолчанию, их не предлагает.
 
 ## Предыдущие версии
 
-[0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [все выпуски](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [все выпуски](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
 > [!CAUTION]
 > Не устанавливайте 0.1.x: эта версия удаляет чаты и проекты, не дожидаясь вашего подтверждения. Канал обновлений Stable всё ещё предлагает 0.1.1.
