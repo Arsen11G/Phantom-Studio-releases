@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Phantom Studio. Cloud and local AI models. Windows 11 and Linux.">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a9ba1"/><stop offset=".55" stop-color="#2a2b2f"/><stop offset="1" stop-color="#7d7e84"/></linearGradient></defs>
+<rect x="1" y="1" width="1278" height="358" rx="24" fill="#fafafa" stroke="#dadadd" stroke-width="2"/>
+<svg x="88" y="68" width="224" height="224" viewBox="140 70 1010 1130"><path fill="url(#m)" fill-rule="evenodd" d="M165 1180 L165 470 C165 415 215 391 265 368 L870 92 C1010 60 1125 150 1125 270 L1125 540 C1125 580 1115 600 1100 612 Z M548 418 L965 497 L495 727 L485 700 L485 520 C485 470 510 418 548 418 Z"/></svg>
+<g font-family="Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<text x="376" y="166" font-size="96" font-weight="600" letter-spacing="-2" fill="#171717">Phantom Studio</text>
+<text x="380" y="232" font-size="42" fill="#626262">Cloud and local AI models</text>
+<text x="380" y="290" font-size="34" fill="#626262">Windows 11 · Linux</text>
+</g>
+<rect x="1096" y="276" width="44" height="8" rx="4" fill="#2f9e57"/><rect x="1148" y="276" width="44" height="8" rx="4" fill="#7c5cd6"/>
+</svg>

@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Download and installation help · Помощь с установкой · Installationshilfe
+    url: https://github.com/Arsen11G/Phantom-Studio-releases#install
+    about: Which file to take and how to install it

@@ -1,0 +1,77 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Phantom Studio" width="100%">
+</picture>
+
+**KI-Modelle aus der Cloud und vom eigenen Rechner in einer App für Windows 11 und Linux.**
+
+[English](README.md) · [Русский](README.ru.md) · **Deutsch**
+
+Aktuelle Version: **0.2.0-alpha.3**, 2026-12-23 — eine Testversion; eine stabile Version gibt es noch nicht.
+
+<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64-setup.exe"><img src="assets/button-windows-de.svg" alt="Für Windows laden" width="300"></a>
+<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.AppImage"><img src="assets/button-linux-de.svg" alt="Für Linux laden" width="300"></a>
+
+[Weitere Installationsarten](#weitere-installationsarten) · [Problem melden](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose)
+
+<img src="assets/screenshots/agent-preview.png" alt="Ein Agent baut eine Webseite, die Live-Vorschau neben dem Chat zeigt sie" width="100%">
+<sub>Der Screenshot zeigt die nächste Version, 0.2.0-alpha.4.</sub>
+
+</div>
+
+## Was die App kann
+
+- **Chat** mit Cloud- und lokalen Modellen an einem Ort: Dateien, PDFs und Bilder, Verzweigungen, Markdown-Export.
+- **Verbinden, was du hast**: API-Schlüssel (Anthropic, OpenAI, Google Gemini und jeder OpenAI-kompatible Dienst), ChatGPT / Codex, Grok Build und Google Antigravity über ihre offiziellen Programme.
+- **Modelle auf dem eigenen Rechner ausführen** mit llama.cpp, Ollama oder LM Studio.
+- **Agenten am Projekt arbeiten lassen**, mit deinen Berechtigungen, und das Ergebnis in der Live-Vorschau sehen.
+- **Die Kontrolle behalten**: Schlüssel liegen im Passwortspeicher des Systems, der Modus Local Only ruft nie die Cloud.
+
+Ein Claude-Pro- oder Max-Tarif wird nur mit seinen Limits angezeigt: Anthropic erlaubt anderen Programmen nicht, darüber zu chatten. Cloud-Dienste können Kosten verursachen. Viele Cloud-Verbindungen sind mit automatischen Tests geprüft, noch nicht mit echten Konten. Die Oberfläche gibt es auf Englisch, Russisch und Deutsch.
+
+## Installation
+
+### Windows 11 (x64)
+
+| Paket | So wird installiert | Download |
+|---|---|---|
+| **Installer (.exe)** — für die meisten empfohlen; aktualisiert sich selbst | Datei ausführen | [setup.exe](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64-setup.exe) |
+| MSI — für verwaltete Rechner; aktualisiert sich nicht selbst | Datei ausführen | [.msi](#weitere-installationsarten) |
+
+Der Installer ist nicht code-signiert, daher kann Windows SmartScreen warnen. Prüfe zuerst die Datei: `Get-FileHash <Datei>` muss zur Zeile in [SHA256SUMS.txt](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/SHA256SUMS.txt) passen. Dann **Weitere Informationen → Trotzdem ausführen**.
+
+### Linux (x86_64, glibc 2.39 oder neuer)
+
+| Paket | So wird installiert | Download |
+|---|---|---|
+| **AppImage** — portabel, ohne Installation; aktualisiert sich selbst | `chmod +x`, dann starten | [AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.AppImage) |
+| DEB — Ubuntu 24.04+, Linux Mint 22+, Debian 13+ | `sudo apt install ./<Datei>.deb` | [.deb](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.deb) |
+| RPM — Fedora und kompatible Systeme | `sudo dnf install ./<Datei>.rpm` | [.rpm](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio-0.2.0-alpha.3-1.x86_64.rpm) |
+
+Ubuntu 22.04 und Debian 12 sind zu alt (`ldd --version` zeigt die glibc-Version). Meldet das AppImage, dass FUSE fehlt, hänge `--appimage-extract-and-run` an.
+
+## Weitere Installationsarten
+
+- [Windows MSI](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64_en-US.msi). Nimm **entweder** den .exe-Installer **oder** das MSI: beide installieren nebeneinander, und du hast zwei Kopien.
+- [Alle Dateien dieser Version](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [Prüfsummen](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/SHA256SUMS.txt). Die Dateien `.sig` und `latest.json` braucht das automatische Update; du brauchst sie nicht.
+
+
+## Aktualisieren
+
+Der .exe-Installer und das AppImage aktualisieren sich im Programm. Bei MSI, DEB und RPM das neue Paket laden und über das alte installieren.
+
+> [!WARNING]
+> Dies ist eine Testversion. Sichere wichtige Projekte und Daten. Für spätere Testversionen wähle **Einstellungen → Updates → Alpha**: der voreingestellte Kanal Stable bietet sie nicht an.
+
+## Frühere Versionen
+
+[0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [alle Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+
+> [!CAUTION]
+> Installiere 0.1.x nicht: diese Version löscht Chats und Projekte, ohne auf deine Bestätigung zu warten. Der Update-Kanal Stable bietet weiterhin 0.1.1 an.
+
+## Probleme und Fragen
+
+[Erstelle ein Issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose) mit System, Version der App und installiertem Paket. Niemals API-Schlüssel oder private Daten einfügen.

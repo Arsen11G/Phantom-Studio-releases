@@ -1,130 +1,77 @@
-# Phantom Studio
+<div align="center">
 
-**One desktop app for cloud and local AI models. Windows 11 and Linux.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Phantom Studio" width="100%">
+</picture>
 
-[English](#english) · [Русский](#русский) · [Deutsch](#deutsch) · [Download](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+**Cloud and local AI models in one desktop app for Windows 11 and Linux.**
 
-> **Alpha.** This repository holds the installers and updates.
+**English** · [Русский](README.ru.md) · [Deutsch](README.de.md)
 
----
+Current version: **0.2.0-alpha.3**, 2026-12-23 — a test version; there is no stable release yet.
 
-## English
+<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64-setup.exe"><img src="assets/button-windows-en.svg" alt="Download for Windows" width="300"></a>
+<a href="https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.AppImage"><img src="assets/button-linux-en.svg" alt="Download for Linux" width="300"></a>
 
-Phantom Studio lets you work with different AI models in one window. Connect a cloud service with your own API key, or run a model on your own computer.
+[Other installation options](#other-installation-options) · [Report a problem](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose)
 
-### What you can do
+<img src="assets/screenshots/agent-preview.png" alt="An agent builds a web page; the live preview beside the chat shows it" width="100%">
+<sub>The screenshot shows the next version, 0.2.0-alpha.4.</sub>
 
-- **Chat with AI**: attach text files, PDFs and images, edit or regenerate messages, branch a chat, and export it to Markdown. Code, formulas and diagrams are displayed properly.
-- **Use cloud models**: Anthropic, Google Gemini and any OpenAI-compatible service.
-- **Run local models**: find GGUF models on Hugging Face, download them and start them with llama.cpp. Ollama and LM Studio work too.
-- **Let agents work on your project**: they can edit files, run commands and tests, and use Git, within the permissions you give them. In UltraCode mode, several agents work as a team.
-- **See the result**: a panel beside the chat shows a live web preview, changed files and terminal output.
-- **Go back**: checkpoints save the state of a project folder so you can restore it.
-- **Stay in control**: API keys are kept in your system's password storage, and Local Only mode uses only local models.
+</div>
 
-The interface is available in English, Russian and German.
+## What it does
 
-### Which file do I need?
+- **Chat** with cloud and local models in one place: files, PDFs and images, branches, Markdown export.
+- **Connect what you have**: API keys (Anthropic, OpenAI, Google Gemini, any OpenAI-compatible service), ChatGPT / Codex, Grok Build and Google Antigravity through their official programs.
+- **Run models on your computer** with llama.cpp, Ollama or LM Studio.
+- **Let agents work on a project** with the permissions you give, and watch the result in a live preview.
+- **Stay in control**: keys stay in the system password store, and Local Only mode never calls the cloud.
 
-Open [Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases) and choose a version, then the file for your system:
+A Claude Pro or Max plan is shown with its limits only: Anthropic does not allow other programs to chat through it. Cloud services may charge for usage. Many cloud connections have been checked with automated tests, not yet with real accounts. The interface is in English, Russian and German.
 
-| System | File |
-|---|---|
-| Windows 11 | `x64-setup.exe` (recommended) or `.msi` |
-| Arch and other recent Linux | `.AppImage` |
-| Ubuntu 24.04 or newer | `.deb` |
-| Fedora | `.rpm` |
+## Install
 
-Linux needs a 64-bit Intel/AMD processor. Version 0.2.0-alpha.3 also needs glibc 2.39 or newer.
+### Windows 11 (x64)
 
-### Before you install
+| Package | How to install | Download |
+|---|---|---|
+| **Installer (.exe)** — recommended for most people; updates itself | Run the file | [setup.exe](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64-setup.exe) |
+| MSI — for managed computers; does not update itself | Run the file | [.msi](#other-installation-options) |
 
-- This is a test version and may contain bugs. Back up important projects and data.
-- This page describes 0.2.0-alpha.3. Version 0.1.1 has fewer features and a known bug: it deletes chats and projects without waiting for your confirmation.
-- The Windows installer is not code-signed, so SmartScreen may show a warning. You can check your download against `SHA256SUMS.txt` in the 0.2.0 releases.
-- Cloud services may charge you for usage. Local models need enough memory, and a good graphics card helps.
-- Cloud connections have mostly been checked with automated tests so far, not with real accounts.
+The installer is not code-signed, so Windows SmartScreen may warn. Check the file first: `Get-FileHash <file>` must show the line of [SHA256SUMS.txt](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/SHA256SUMS.txt). Then choose **More info → Run anyway**.
 
-Found a bug? [Open an issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues).
+### Linux (x86_64, glibc 2.39 or newer)
 
----
+| Package | How to install | Download |
+|---|---|---|
+| **AppImage** — portable, nothing to install; updates itself | `chmod +x` the file, then run it | [AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.AppImage) |
+| DEB — Ubuntu 24.04+, Linux Mint 22+, Debian 13+ | `sudo apt install ./<file>.deb` | [.deb](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_amd64.deb) |
+| RPM — Fedora and compatible | `sudo dnf install ./<file>.rpm` | [.rpm](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio-0.2.0-alpha.3-1.x86_64.rpm) |
 
-## Русский
+Ubuntu 22.04 and Debian 12 are too old (`ldd --version` shows your glibc). If the AppImage says that FUSE is missing, add `--appimage-extract-and-run`.
 
-Phantom Studio позволяет работать с разными моделями ИИ в одном окне. Подключите облачный сервис со своим API-ключом или запустите модель прямо на своём компьютере.
+## Other installation options
 
-### Что умеет программа
+- [Windows MSI](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/Phantom-Studio_0.2.0-alpha.3_x64_en-US.msi). Use **either** the .exe installer **or** the MSI: they install side by side and leave you with two copies.
+- [All files of this version](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [checksums](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.3/SHA256SUMS.txt). Files ending in `.sig` and `latest.json` are used by the automatic update; you do not need them.
 
-- **Чат с ИИ**: прикрепляйте текстовые файлы, PDF и изображения, редактируйте сообщения и генерируйте ответы заново, создавайте ветки чата и экспортируйте его в Markdown. Код, формулы и диаграммы отображаются как надо.
-- **Облачные модели**: Anthropic, Google Gemini и любые сервисы, совместимые с OpenAI API.
-- **Локальные модели**: находите модели GGUF на Hugging Face, скачивайте их и запускайте через llama.cpp. Ollama и LM Studio тоже поддерживаются.
-- **Агенты для ваших проектов**: они редактируют файлы, запускают команды и тесты, работают с Git, но только в рамках выданных вами разрешений. В режиме UltraCode несколько агентов работают командой.
-- **Результат сразу виден**: на панели рядом с чатом показаны веб-страница в реальном времени, изменённые файлы и вывод терминала.
-- **Возможность вернуться назад**: контрольные точки сохраняют состояние папки проекта, и его можно восстановить.
-- **Контроль остаётся у вас**: API-ключи лежат в системном хранилище паролей, а режим Local Only использует только локальные модели.
 
-Интерфейс доступен на английском, русском и немецком языках.
+## Updating
 
-### Какой файл скачать?
+The .exe installer and the AppImage update inside the program. For MSI, DEB and RPM download the new package and install it over the old one.
 
-Откройте [Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases), выберите версию, а затем файл для своей системы:
+> [!WARNING]
+> This is a test version. Back up important projects and data. To receive later test versions, choose **Settings → Updates → Alpha**: the default channel, Stable, does not offer them.
 
-| Система | Файл |
-|---|---|
-| Windows 11 | `x64-setup.exe` (рекомендуется) или `.msi` |
-| Arch и другие свежие дистрибутивы Linux | `.AppImage` |
-| Ubuntu 24.04 и новее | `.deb` |
-| Fedora | `.rpm` |
+## Previous versions
 
-Для Linux нужен 64-битный процессор Intel/AMD. Версии 0.2.0-alpha.3 также требуется glibc 2.39 или новее.
+[0.2.0-alpha.2](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.2) · [all releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
-### Перед установкой
+> [!CAUTION]
+> Do not install 0.1.x: it deletes chats and projects without waiting for your confirmation. The Stable update channel still offers 0.1.1.
 
-- Это тестовая версия, в ней могут быть ошибки. Сделайте резервную копию важных проектов и данных.
-- Здесь описана версия 0.2.0-alpha.3. В версии 0.1.1 меньше функций и есть известная ошибка: чаты и проекты удаляются, не дожидаясь вашего подтверждения.
-- У установщика для Windows нет цифровой подписи, поэтому SmartScreen может показать предупреждение. Скачанный файл можно проверить по `SHA256SUMS.txt` в релизах 0.2.0.
-- Облачные сервисы могут брать плату за использование. Локальным моделям нужно достаточно памяти, желательна хорошая видеокарта.
-- Облачные подключения пока проверены в основном автотестами, а не с реальными аккаунтами.
+## Problems and questions
 
-Нашли ошибку? [Создайте issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues).
-
----
-
-## Deutsch
-
-Mit Phantom Studio nutzt du verschiedene KI-Modelle in einem einzigen Fenster. Verbinde einen Cloud-Dienst mit deinem eigenen API-Schlüssel oder starte ein Modell direkt auf deinem Computer.
-
-### Das kann die App
-
-- **Mit KI chatten**: Hänge Textdateien, PDFs und Bilder an, bearbeite Nachrichten oder lass Antworten neu erzeugen, verzweige Chats und exportiere sie als Markdown. Code, Formeln und Diagramme werden sauber dargestellt.
-- **Cloud-Modelle nutzen**: Anthropic, Google Gemini und alle OpenAI-kompatiblen Dienste.
-- **Lokale Modelle ausführen**: Suche GGUF-Modelle auf Hugging Face, lade sie herunter und starte sie mit llama.cpp. Auch Ollama und LM Studio werden unterstützt.
-- **Agenten am Projekt arbeiten lassen**: Sie bearbeiten Dateien, führen Befehle und Tests aus und nutzen Git, aber nur mit den Rechten, die du ihnen gibst. Im UltraCode-Modus arbeiten mehrere Agenten als Team.
-- **Ergebnisse sofort sehen**: Ein Bereich neben dem Chat zeigt eine Live-Vorschau von Webseiten, geänderte Dateien und die Terminal-Ausgabe.
-- **Zurückspringen**: Checkpoints sichern den Stand eines Projektordners, damit du ihn wiederherstellen kannst.
-- **Die Kontrolle behalten**: API-Schlüssel liegen im Passwortspeicher deines Systems, und der Modus „Local Only“ verwendet nur lokale Modelle.
-
-Die Oberfläche gibt es auf Englisch, Russisch und Deutsch.
-
-### Welche Datei brauche ich?
-
-Öffne [Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases), wähle eine Version und dann die Datei für dein System:
-
-| System | Datei |
-|---|---|
-| Windows 11 | `x64-setup.exe` (empfohlen) oder `.msi` |
-| Arch und andere aktuelle Linux-Distributionen | `.AppImage` |
-| Ubuntu 24.04 oder neuer | `.deb` |
-| Fedora | `.rpm` |
-
-Linux benötigt einen 64-Bit-Prozessor von Intel oder AMD. Version 0.2.0-alpha.3 braucht außerdem glibc 2.39 oder neuer.
-
-### Vor der Installation
-
-- Das ist eine Testversion, die Fehler enthalten kann. Sichere wichtige Projekte und Daten.
-- Diese Seite beschreibt 0.2.0-alpha.3. Version 0.1.1 hat weniger Funktionen und einen bekannten Fehler: Sie löscht Chats und Projekte, ohne deine Bestätigung abzuwarten.
-- Das Windows-Installationsprogramm ist nicht signiert, daher kann SmartScreen warnen. Deinen Download kannst du mit `SHA256SUMS.txt` in den 0.2.0-Releases prüfen.
-- Cloud-Dienste können Kosten verursachen. Lokale Modelle brauchen genug Speicher, eine gute Grafikkarte hilft.
-- Cloud-Verbindungen wurden bisher vor allem mit automatischen Tests geprüft, nicht mit echten Konten.
-
-Fehler gefunden? [Erstelle ein Issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues).
+[Open an issue](https://github.com/Arsen11G/Phantom-Studio-releases/issues/new/choose) with your system, the app version and the package you installed. Never paste API keys or private data.
