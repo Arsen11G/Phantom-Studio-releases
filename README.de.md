@@ -61,7 +61,7 @@ Ubuntu 22.04 und Debian 12 sind zu alt (`ldd --version` zeigt die glibc-Version)
 
 Frühe Versionen mit unfertigen Teilen. Sichere zuerst deine Daten: zurück zu einer älteren Version geht nicht.
 
-[Windows](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64-setup.exe) · [Linux AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-linux-x86_64.AppImage) · [Neuerungen](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.4) — Version 0.2.0-alpha.4
+[Windows](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.5/Phantom-Studio-0.2.0-alpha.5-windows-x64-setup.exe) · [Linux AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.5/Phantom-Studio-0.2.0-alpha.5-linux-x86_64.AppImage) · [Neuerungen](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.5) — Version 0.2.0-alpha.5
 
 ## Aktualisieren
 
@@ -70,7 +70,7 @@ Das Programm aktualisiert sich selbst: .exe-Installer und AppImage direkt, DEB u
 
 ## Frühere Versionen
 
-[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [alle Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+[0.2.0-alpha.4](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.4) · [0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [alle Releases](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
 > [!CAUTION]
 > Installiere 0.1.1 und 0.1.0 nicht: Sie löschen Chats und Projekte, ohne auf deine Bestätigung zu warten. 0.1.2 fragt vorher.

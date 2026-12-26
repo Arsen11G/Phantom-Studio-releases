@@ -61,7 +61,7 @@ Ubuntu 22.04 и Debian 12 слишком старые (`ldd --version` пока�
 
 Ранние версии с незаконченными частями. Сначала сделайте резервную копию: вернуться на старую версию нельзя.
 
-[Windows](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-windows-x64-setup.exe) · [Linux AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.4/Phantom-Studio-0.2.0-alpha.4-linux-x86_64.AppImage) · [что нового](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.4) — версия 0.2.0-alpha.4
+[Windows](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.5/Phantom-Studio-0.2.0-alpha.5-windows-x64-setup.exe) · [Linux AppImage](https://github.com/Arsen11G/Phantom-Studio-releases/releases/download/v0.2.0-alpha.5/Phantom-Studio-0.2.0-alpha.5-linux-x86_64.AppImage) · [что нового](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.5) — версия 0.2.0-alpha.5
 
 ## Обновление
 
@@ -70,7 +70,7 @@ Ubuntu 22.04 и Debian 12 слишком старые (`ldd --version` пока�
 
 ## Предыдущие версии
 
-[0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [все выпуски](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
+[0.2.0-alpha.4](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.4) · [0.2.0-alpha.3](https://github.com/Arsen11G/Phantom-Studio-releases/releases/tag/v0.2.0-alpha.3) · [все выпуски](https://github.com/Arsen11G/Phantom-Studio-releases/releases)
 
 > [!CAUTION]
 > Не устанавливайте 0.1.1 и 0.1.0: они удаляют чаты и проекты, не дожидаясь вашего подтверждения. 0.1.2 сначала спрашивает.
